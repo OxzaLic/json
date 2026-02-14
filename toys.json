@@ -1,7 +1,7 @@
 [
   {
     "id": "t1",
-    "name": "SQUEAKY RABB",
+    "name": "SQUEAKY RABBIT",
     "brand": "PLAYWILD",
     "price": 450,
     "stock": 100,
@@ -41,3 +41,4 @@
   }
 
 ]
+
