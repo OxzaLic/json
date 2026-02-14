@@ -1,0 +1,42 @@
+[
+  {
+    "id": "t1",
+    "name": "SQUEAKY RABBIT",
+    "brand": "PLAYWILD",
+    "price": 450,
+    "stock": 100,
+    "isOut": false,
+    "isNew": true,
+    "image": "https://planetjunior.pk/cdn/shop/files/cute-walking-bunny-with-squeaky-sounds-622894.webp?v=1715005220"
+  },
+  {
+    "id": "t2",
+    "name": "DURABLE TUG ROPE",
+    "brand": "TOUGHBITE",
+    "price": 320,
+    "stock": 0,
+    "isOut": true,
+    "isNew": false,
+    "image": "https://m.media-amazon.com/images/I/71pqewKQLfL._AC_UF1000,1000_QL80_.jpg"
+  },
+  {
+    "id": "t3",
+    "name": "INDESTRUCTIBLE BALL",
+    "brand": "IRON JAW",
+    "price": 550,
+    "stock": 60,
+    "isOut": false,
+    "isNew": true,
+    "image": "https://www.modernk9.ca/cdn/shop/products/1421317708.jpg?v=1605481676"
+  },
+  {
+    "id": "t4",
+    "name": "FLYING DISC PRO",
+    "brand": "AERODOG",
+    "price": 280,
+    "stock": 40,
+    "isOut": false,
+    "isNew": false,
+    "image": "https://www.italkpet.com/cdn/shop/products/dog-flyer-pet-rubber-flying-disc-dog-frisbee-toy-italkpet-1.jpg?v=1712060208?odnHeight=117&odnWidth=117&odnBg=FFFFFF"
+  }
+]
