@@ -1,7 +1,7 @@
 [
   {
     "id": "t1",
-    "name": "SQUEAKY RABBIT",
+    "name": "SQUEAKY RABB",
     "brand": "PLAYWILD",
     "price": 450,
     "stock": 100,
@@ -39,4 +39,5 @@
     "isNew": false,
     "image": "https://www.italkpet.com/cdn/shop/products/dog-flyer-pet-rubber-flying-disc-dog-frisbee-toy-italkpet-1.jpg?v=1712060208?odnHeight=117&odnWidth=117&odnBg=FFFFFF"
   }
+
 ]
